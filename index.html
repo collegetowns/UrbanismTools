@@ -384,6 +384,7 @@ const ICONS = {
   trophy:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4h10v5a5 5 0 01-10 0z"/><path d="M7 6H4a3 3 0 003 4M17 6h3a3 3 0 01-3 4"/><path d="M12 14v3M8 21h8M9 17h6v4H9z"/></svg>',
   stairs:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 21h4v-4h4v-4h4V9h4V5h2"/><path d="M3 21h18"/></svg>',
   kitchen:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a7 7 0 00-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 00-7-7z"/><path d="M9.5 7v3a2.5 2.5 0 005 0V7M12 7v7"/></svg>',
+  walk:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="13" cy="4" r="2"/><path d="M9 21l2-6 3 3v3M7 12l3-4 4 1 2 4 3 1"/><path d="M11 15l1-5"/></svg>',
   key:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="8" cy="14" r="4"/><path d="M11 11l9-9M17 5l3 3M15 7l2 2"/></svg>'
 };
 const MINI_CUP = '<svg viewBox="0 0 60 70" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="mg" x1="0" x2="1"><stop offset="0" stop-color="#9C7322"/><stop offset=".35" stop-color="#F6DC8E"/><stop offset=".7" stop-color="#E7B94E"/><stop offset="1" stop-color="#8A6420"/></linearGradient></defs><path d="M14 12C2 12 2 30 17 32M46 12C58 12 58 30 43 32" fill="none" stroke="#D9A93F" stroke-width="3.5" stroke-linecap="round"/><path d="M12 7h36c0 22-8 31-18 32C20 38 12 29 12 7z" fill="url(#mg)"/><path d="M27 39h6l1.5 9h-9z" fill="url(#mg)"/><rect x="18" y="48" width="24" height="7" rx="1" fill="#3E2716"/><rect x="15" y="55" width="30" height="9" rx="1" fill="#2A1A0E"/><path d="M18 11c1 10 4 17 8 21" stroke="#fff" stroke-opacity=".55" stroke-width="2" fill="none" stroke-linecap="round"/></svg>';
@@ -442,6 +443,10 @@ const TOOLS = [
    desc:'Neighborhood livability scores for 50 European cities, built entirely from OpenStreetMap data across 22 kinds of places, from transit stops to grocery stores.',
    for:['Movers','Travelers'], price:'FREE',},
 
+  {case:'maps', name:'Walkipedia', kw:'wikipedia walking walk tour history landmarks local map nearby uk', maker:'Neil Scott', icon:'walk',
+   url:'https://www.neil-scott.com/walkipedia/',
+   desc:'An encyclopedia you can walk around. Maps every Wikipedia article within a short walk of you or any town, street or landmark you search. Star the ones you like to plan a walk past them, then open the route in Google Maps.',
+   for:['Walkers','Explorers','Everyone'], price:'FREE'},
   // Games & Sims
   {case:'games', name:'Adaptive Reuse Corner', kw:'adaptive reuse historic preservation churches game voting housing', maker:'College Towns', icon:'reuse', ct:true,
    url:'https://adaptivereusecorner.collegetowns.org/',
